@@ -4859,10 +4859,7 @@ hr {
   color: #e5484d;
 }
 
-/* Author and distinctions in the standalone publication list. */
-.paper-author {
-  color: #174d88;
-}
+/* Distinctions in the standalone publication list. */
 .paper-award,
 .paper-quartile {
   color: #990000;
@@ -4877,9 +4874,6 @@ hr {
 }
 .paper-quartile {
   white-space: nowrap;
-}
-[data-theme="dark"] .paper-author {
-  color: #9bc2ff;
 }
 [data-theme="dark"] .paper-award,
 [data-theme="dark"] .paper-quartile {
